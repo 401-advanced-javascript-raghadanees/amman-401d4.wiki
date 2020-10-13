@@ -25,10 +25,11 @@ Our component lived a good life, but all good things must come to an end. The un
 
 
 Resources:
-https://www.freecodecamp.org/news/these-are-the-concepts-you-should-know-in-react-js-after-you-learn-the-basics-ee1d2f4b8030/
-https://codeburst.io/a-quick-intro-to-reacts-props-children-cb3d2fce4891
-https://reactjs.org/docs/composition-vs-inheritance.html
-https://testing-library.com/docs/react-testing-library/example-intro
-https://www.npmjs.com/package/react-if
-https://testing-library.com/docs/dom-testing-library/api-async
+
+- https://www.freecodecamp.org/news/these-are-the-concepts-you-should-know-in-react-js-after-you-learn-the-basics-ee1d2f4b8030/
+- https://codeburst.io/a-quick-intro-to-reacts-props-children-cb3d2fce4891
+- https://reactjs.org/docs/composition-vs-inheritance.html
+- https://testing-library.com/docs/react-testing-library/example-intro
+- https://www.npmjs.com/package/react-if
+- https://testing-library.com/docs/dom-testing-library/api-async
 
