@@ -11,6 +11,8 @@ When starting a new project, you need to determine which type of router to use. 
 
 Usually it is preferable to use a <BrowserRouter>, but if your website will be hosted on a server that only serves static files, then the <HashRouter> is a good solution.
 
+# Hooks
+React Router ships with a few hooks that let you access the state of the router and perform navigation from inside your components.
 
 
 
