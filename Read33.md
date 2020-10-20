@@ -37,13 +37,14 @@ function Toolbar() {
 ## API
 #### React.createContext
 ``` const MyContext = React.createContext(defaultValue); ```
-Creates a Context object. When React renders a component that subscribes to this Context object it will read the current context value from the closest matching Provider above it in the tree.
+- Creates a Context object. When React renders a component that subscribes to this Context object it will read the current context value from the closest matching Provider above it in the tree.
 
 The defaultValue argument is only used when a component does not have a matching Provider above it in the tree. This can be helpful for testing components in isolation without wrapping them.
 
 #### Context.Provider
 ``` <MyContext.Provider value={/* some value */}> ```
-Every Context object comes with a Provider React component that allows consuming components to subscribe to context changes.
+
+- Every Context object comes with a Provider React component that allows consuming components to subscribe to context changes.
 
 Accepts a value prop to be passed to consuming components that are descendants of this Provider. One Provider can be connected to many consumers. Providers can be nested to override values deeper within the tree.
 
