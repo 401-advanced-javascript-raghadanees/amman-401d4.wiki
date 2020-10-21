@@ -50,3 +50,8 @@ onLogin(userId) {
   }
 }
 ```
+
+
+Resources"
+- https://digitalguardian.com/blog/what-role-based-access-control-rbac-examples-benefits-and-more
+- https://www.npmjs.com/package/react-cookies
