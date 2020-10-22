@@ -10,10 +10,12 @@ A graph is a non-linear data structure that can be looked at as a collection of 
 # Directed vs Undirected
 ### Undirected Graphs
 An Undirected Graph is a graph where each edge is undirected or bi-directional. This means that the undirected graph does not move in any direction.
+
 ![Image](https://codefellows.github.io/common_curriculum/data_structures_and_algorithms/Code_401/class-35/resources/assets/UndirectedGraph.PNG)
 ### Directed Graphs (Digraph)
 A Directed Graph also called a Digraph is a graph where every edge is directed.
 The Digraph has arrows pointing to specific nodes.
+
 ![Image](https://codefellows.github.io/common_curriculum/data_structures_and_algorithms/Code_401/class-35/resources/assets/DirectedGraph.PNG)
 
 # Complete vs Connected vs Disconnected
@@ -33,3 +35,6 @@ This can also be represented as what we know as a tree.
 A Cyclic graph is a graph that has cycles.
 
 A cycle is defined as a path of a positive length that starts and ends at the same vertex.
+
+Reference:
+- https://codefellows.github.io/common_curriculum/data_structures_and_algorithms/Code_401/class-35/resources/graphs.html
