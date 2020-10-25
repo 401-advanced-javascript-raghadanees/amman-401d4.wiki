@@ -11,6 +11,8 @@ RTK includes utilities that help simplify many common use cases, including store
 ## Basic Example#
 The whole state of your app is stored in an object tree inside a single store. The only way to change the state tree is to emit an action, an object describing what happened. To specify how the actions transform the state tree, you write pure reducers.
 ```
+
+
 import { createStore } from 'redux'
 /**
  * This is a reducer, a pure function with (state, action) => state signature.
@@ -54,3 +56,8 @@ store.dispatch({ type: 'INCREMENT' })
 store.dispatch({ type: 'DECREMENT' })
 // 1
 ```
+## Here are some suggestions on when it makes sense to use Redux:
+
+You have reasonable amounts of data changing over time
+You need a single source of truth for your state
+You find that keeping all your state in a top-level component is no longer sufficient
