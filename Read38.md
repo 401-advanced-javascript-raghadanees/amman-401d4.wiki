@@ -23,3 +23,7 @@ Thunk is a programming concept where a function is used to delay the evaluation/
 With a plain basic Redux store, you can only do simple synchronous updates by dispatching an action. Middleware extends the store's abilities, and lets you write async logic that interacts with the store.
 
 Thunks are the recommended middleware for basic Redux side effects logic, including complex synchronous logic that needs access to the store, and simple async logic like AJAX requests.
+
+
+index.js is a file where we have to initialize the Redux store .To include the Redux Thunk middleware in the dispatch mechanism we use the applyMiddleware() store enhancer from Redux, as shown below:
+
